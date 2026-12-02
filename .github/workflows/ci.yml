@@ -37,7 +37,7 @@ jobs:
           toolchain: 1.76.0,nightly,stable
 
       - name: Install just and nextest
-        uses: taiki-e/install-action@v2.90.3
+        uses: taiki-e/install-action@v2.90.8
         with:
           tool: just,cargo-nextest
 
