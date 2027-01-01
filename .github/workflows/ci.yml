@@ -42,7 +42,7 @@ jobs:
           tool: just,cargo-nextest
 
       - name: Install Nix
-        uses: nixbuild/nix-quick-install-action@v35
+        uses: nixbuild/nix-quick-install-action@v36
 
       - name: Enter Nix devshell
         uses: nicknovitski/nix-develop@v1.2.1
